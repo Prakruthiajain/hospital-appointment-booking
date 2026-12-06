@@ -1,0 +1,6 @@
+{
+  "name": "Sahyaadri Multispeciality Hospital",
+  "description": "Multispeciality hospital website and smart doctor appointment booking platform in Hassan, Karnataka. 24-hour emergency care, specialist departments, consultation schedules, and secure hospital admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
